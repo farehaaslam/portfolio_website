@@ -94,11 +94,11 @@ export function ProjectsSection() {
 
     </div>
 
-      <div className="space-y-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {projects.map((project, idx) => (
           <div
             key={idx}
-            className="border border-border rounded-lg p-4 md:p-6 hover:border-foreground/50 hover:bg-muted/30 transition-all"
+            className="h-full min-w-0 border border-border rounded-lg p-4 md:p-6 hover:border-foreground/50 hover:bg-muted/30 transition-all"
           >
             <div className="flex items-start justify-between gap-4 mb-3">
               <div className="flex-1">
