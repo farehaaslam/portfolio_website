@@ -25,11 +25,14 @@ export function Navigation() {
           </div>
 
           <div className="hidden md:flex items-center gap-8">
-            <a href="#projects" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+            <a href="/#projects" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
               Projects
             </a>
-            <a href="#experience" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+            <a href="/#experience" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
               Experience
+            </a>
+            <a href="/reading" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+              Reading
             </a>
           </div>
         </div>
@@ -55,11 +58,14 @@ export function Navigation() {
 
       {isOpen && (
         <div className="md:hidden border-t border-border bg-background/50 backdrop-blur-sm px-6 py-4 flex flex-col gap-4">
-          <a href="#projects" className="text-muted-foreground hover:text-foreground transition-colors">
+          <a href="/#projects" className="text-muted-foreground hover:text-foreground transition-colors">
             Projects
           </a>
-          <a href="#experience" className="text-muted-foreground hover:text-foreground transition-colors">
+          <a href="/#experience" className="text-muted-foreground hover:text-foreground transition-colors">
             Experience
+          </a>
+          <a href="/reading" className="text-muted-foreground hover:text-foreground transition-colors">
+            Reading
           </a>
           <a
             href="/resume.pdf"

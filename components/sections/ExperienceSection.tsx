@@ -8,10 +8,18 @@ export function ExperienceSection() {
       role: 'Developer Team Member',
       company: 'Department of Computer Engineering',
       organization: 'Jamia Millia Islamia',
-      timeline: 'Aug 2023 - Present',
+      timeline: 'Aug 2024 - Present',
       location: 'New Delhi, India',
       description:
         'Enhancing and maintaining the official department website, adding new features, and deploying content updates.',
+    },
+      {
+      role: 'Backend Engineering intern',
+      company: 'Hyrup',
+      timeline: 'Aug 2025 - Oct 2025',
+      location: 'New Delhi, India',
+      description:
+        'Worked on backend development, implementing APIs and optimizing database queries for improved performance.',
     },
 
   ]
