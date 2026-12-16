@@ -1,7 +1,7 @@
 ---
 title: Network Security — Phishing Detection System
 status: published
-featured: true
+featured: false
 tech:
   - Python
   - Scikit-Learn
