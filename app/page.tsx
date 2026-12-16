@@ -1,17 +1,25 @@
 import { cms } from '@/lib/cms'
 import type { PortfolioProject } from '@/lib/projects'
+import type { ResearchArea } from '@/lib/research'
 import { Navigation } from '@/components/Navigation'
 import { Sidebar } from '@/components/Sidebar'
 import { MainContent } from '@/components/MainContent'
 import { Footer } from '@/components/Footer'
 
 export default async function Home() {
-  const entries = await cms.getEntries('projects')
-  const projects = entries
+  const [projectEntries, researchEntries] = await Promise.all([
+    cms.getEntries('projects'),
+    cms.getEntries('research-areas'),
+  ])
+  const projects = projectEntries
     .filter((entry) => entry.data.status === 'published')
     .map((entry) => entry.data as PortfolioProject)
   const featuredProjects = projects.filter((project) => project.featured)
   const otherProjects = projects.filter((project) => !project.featured)
+  const researchAreas = researchEntries
+    .filter((entry) => entry.data.status === 'published')
+    .map((entry) => entry.data as ResearchArea)
+    .sort((first, second) => first.order - second.order)
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -28,7 +36,11 @@ export default async function Home() {
           
           {/* Right Content - col-span-8 */}
           <div className="lg:col-span-8">
-            <MainContent featuredProjects={featuredProjects} otherProjects={otherProjects} />
+            <MainContent
+              featuredProjects={featuredProjects}
+              researchAreas={researchAreas}
+              otherProjects={otherProjects}
+            />
           </div>
         </div>
       </div>

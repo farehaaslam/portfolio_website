@@ -1,0 +1,37 @@
+---
+title: Inference Engineering
+subtitle: "Understanding how neural networks execute, how LLM inference works, and how attention and decoding techniques can make AI systems faster and more efficient."
+order: 1
+status: published
+entries:
+  - title: "Inference Engineering"
+    authors: "Philip Kiely"
+    publication: "Baseten Books, 2026"
+    type: "Book"
+    url: "https://www.baseten.co/inference-engineering/book/"
+    description: "A practical exploration of LLM inference, model execution, GPU hardware, optimization techniques, and production model serving."
+  - title: "Attention Is All You Need"
+    authors: "Ashish Vaswani et al."
+    publication: "NeurIPS, 2017"
+    type: "Paper"
+    url: "https://arxiv.org/abs/1706.03762"
+    description: "Introduces the Transformer architecture based entirely on attention mechanisms, replacing recurrence and convolution in sequence transduction tasks."
+  - title: "Fast Inference from Transformers via Speculative Decoding"
+    authors: "Yaniv Leviathan, Matan Kalman, Yossi Matias"
+    publication: "ICML, 2023"
+    type: "Paper"
+    url: "https://arxiv.org/abs/2211.17192"
+    description: "Introduces speculative decoding, using draft tokens and parallel verification to accelerate autoregressive generation while preserving the target model distribution."
+  - title: "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
+    authors: "Tri Dao et al."
+    publication: "NeurIPS, 2022"
+    type: "Paper"
+    url: "https://arxiv.org/abs/2205.14135"
+    description: "Introduces IO-aware exact attention using tiling to reduce memory transfers between GPU high-bandwidth memory and on-chip SRAM."
+  - title: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
+    authors: "Woosuk Kwon et al."
+    publication: "SOSP, 2023"
+    type: "Paper"
+    url: "https://arxiv.org/abs/2309.06180"
+    description: "Introduces PagedAttention, a virtual-memory-inspired approach to managing KV cache memory in LLM serving systems, enabling efficient memory allocation and higher serving throughput."
+---
