@@ -14,35 +14,35 @@ export function ProjectsSection() {
   const projects: Project[] = [
     
     
-  {
-  title: 'Network Security — Phishing Detection System',
-  tech: ['Python', 'Scikit-Learn', 'MLflow', 'FastAPI', 'MongoDB', 'AWS', 'Docker', 'GitHub Actions'],
-  description: [
-    'Built an end-to-end production ML system classifying websites using 31 URL features across 11,000+ labeled records, achieving optimal performance via GridSearchCV hyperparameter tuning.',
-    'Engineered an automated pipeline featuring MongoDB data ingestion, automated schema validation, and Kolmogorov-Smirnov statistical testing for data drift detection.',
-    'Developed a containerized FastAPI REST API deployed via GitHub Actions CI/CD pipelines to AWS (EC2/ECR) with automated weekly cron-job retraining workflows.',
-  ],
-  link: 'https://github.com/farehaaslam/network_security',
-},
-{
-  title: "gUrrT — Local-First Video Intelligence Engine",
-  tech: [
-    "Python",
-    "llama.cpp",
-    "GGUF",
-    "Faster-Whisper",
-    "CLIP",
-    "ChromaDB",
-    "FastAPI"
-  ],
-  description: [
-    "Open-source Video-RAG framework with 6K+ PyPI downloads for semantic video understanding and retrieval.",
-    "Built a multimodal indexing pipeline combining speech transcription, visual embeddings, and vector search for video-grounded question answering.",
-    "Integrated llama.cpp with quantized GGUF vision-language models, achieving up to 16× faster local indexing on consumer hardware.",
-    "Designed a temporal persistence filtering algorithm to reduce redundant frame captioning and improve indexing throughput."
-  ],
-  link: "https://github.com/farehaaslam/gurrt"
-},
+//   {
+//   title: 'Network Security — Phishing Detection System',
+//   tech: ['Python', 'Scikit-Learn', 'MLflow', 'FastAPI', 'MongoDB', 'AWS', 'Docker', 'GitHub Actions'],
+//   description: [
+//     'Built an end-to-end production ML system classifying websites using 31 URL features across 11,000+ labeled records, achieving optimal performance via GridSearchCV hyperparameter tuning.',
+//     'Engineered an automated pipeline featuring MongoDB data ingestion, automated schema validation, and Kolmogorov-Smirnov statistical testing for data drift detection.',
+//     'Developed a containerized FastAPI REST API deployed via GitHub Actions CI/CD pipelines to AWS (EC2/ECR) with automated weekly cron-job retraining workflows.',
+//   ],
+//   link: 'https://github.com/farehaaslam/network_security',
+// },
+// {
+//   title: "gUrrT — Local-First Video Intelligence Engine",
+//   tech: [
+//     "Python",
+//     "llama.cpp",
+//     "GGUF",
+//     "Faster-Whisper",
+//     "CLIP",
+//     "ChromaDB",
+//     "FastAPI"
+//   ],
+//   description: [
+//     "Open-source Video-RAG framework with 6K+ PyPI downloads for semantic video understanding and retrieval.",
+//     "Built a multimodal indexing pipeline combining speech transcription, visual embeddings, and vector search for video-grounded question answering.",
+//     "Integrated llama.cpp with quantized GGUF vision-language models, achieving up to 16× faster local indexing on consumer hardware.",
+//     "Designed a temporal persistence filtering algorithm to reduce redundant frame captioning and improve indexing throughput."
+//   ],
+//   link: "https://github.com/farehaaslam/gurrt"
+// },
     {
       title: 'Local Voice AI Agent',
       tech: ['Python', 'Ollama', 'Llama 3.1', 'Faster-Whisper', 'Gradio'],
@@ -89,7 +89,7 @@ export function ProjectsSection() {
   return (
     <section id="projects" className="space-y-8">
       <div>
-        <h2 className="text-2xl md:text-3xl font-bold text-white mb-2">Featured Projects</h2>
+        <h2 className="text-2xl md:text-3xl font-bold text-white mb-2">Other Projects</h2>
                               <div className="h-1 w-16 bg-white rounded-full mb-5" />
 
     </div>
