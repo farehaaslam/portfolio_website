@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { defineCollection, defineConfig, fields } from 'v0-cms/config'
+import { defaultSchema, defineCollection, defineConfig, fields } from 'v0-cms/config'
 
 export default defineConfig({
   collections: {
@@ -35,6 +35,14 @@ export default defineConfig({
             description: z.string().min(1),
           }),
         ),
+      }),
+    }),
+    blogs: defineCollection({
+      label: 'Blogs',
+      schema: defaultSchema.extend({
+        author: z.string().default('Fareha Aslam'),
+        readingTime: z.string().optional(),
+        externalUrl: fields.url().optional(),
       }),
     }),
   },

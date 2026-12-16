@@ -1,56 +1,40 @@
-import { ExternalLink } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
+import Link from 'next/link'
+import type { BlogEntry } from '@/lib/blogs'
 
-interface BlogPost {
-  title: string
-  url: string
+interface BlogSectionProps {
+  posts: BlogEntry[]
 }
 
-const blogPosts: BlogPost[] = [
-  {
-    title:'How switching to llama.cpp made captioning 2-4X faster',
-    url:'https://medium.com/@farehaaslam25/how-switching-to-llama-cpp-made-captioning-2-4x-faster-52620c8d7fe5'
-  },
-  {
-    title: 'Building a Fully Local Voice AI Agent (No APIs, No Cloud)',
-    url: 'https://medium.com/@farehaaslam25/building-a-fully-local-voice-ai-agent-no-apis-no-cloud-d65639f671ee'
-  },
-  {
-    title: 'Memory in AI Agents and Assistance',
-    url: 'https://medium.com/@farehaaslam25/memory-in-ai-agents-and-assistance-586350d6507d'
-  }
-]
+export function BlogSection({ posts }: BlogSectionProps) {
+  const recentPosts = posts.slice(0, 3)
 
-export function BlogSection() {
   return (
-    <section className="space-y-3">
-      {/* Section Header */}
+    <section id="blogs" className="flex flex-col gap-4">
       <div>
-        <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-2">Blogs</h2>
-        <div className="h-1 w-16 bg-white rounded-full" />
+        <h2 className="mb-2 text-2xl font-bold text-foreground text-balance md:text-3xl">Writing</h2>
+        <div className="h-1 w-16 rounded-full bg-primary" />
       </div>
 
-      {/* Blogs Stack */}
-      <div className="space-y-3">
-        {blogPosts.map((post) => (
-          <a
-            key={post.url}
-            href={post.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group flex items-center justify-between p-4 rounded-lg border border-border bg-background/50 hover:border-foreground/20 hover:bg-background/80 transition-all duration-300"
+      <div className="flex flex-col gap-3">
+        {recentPosts.map((post) => (
+          <Link
+            key={post.slug}
+            href={`/blog/${post.slug}`}
+            className="group flex items-center justify-between gap-4 rounded-lg border border-border bg-background/50 p-4 transition-colors hover:border-foreground/20 hover:bg-background/80"
           >
-            {/* Title */}
-            <span className="text-sm font-medium text-muted-foreground group-hover:text-foreground transition-colors pr-4">
+            <span className="text-sm font-medium text-muted-foreground transition-colors group-hover:text-foreground">
               {post.title}
             </span>
-
-            {/* Icon Wrapper */}
-            <div className="flex-shrink-0 p-1.5 rounded-md bg-muted/50 border border-border group-hover:border-foreground/20 group-hover:bg-background transition-colors">
-              <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-foreground transition-colors" />
-            </div>
-          </a>
+            <ArrowRight aria-hidden="true" className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-foreground" />
+          </Link>
         ))}
       </div>
+
+      <Link href="/blog" className="inline-flex items-center gap-2 self-start text-sm font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:decoration-foreground">
+        Browse all writing
+        <ArrowRight aria-hidden="true" className="size-4" />
+      </Link>
     </section>
   )
 }

@@ -5,11 +5,13 @@ import { Navigation } from '@/components/Navigation'
 import { Sidebar } from '@/components/Sidebar'
 import { MainContent } from '@/components/MainContent'
 import { Footer } from '@/components/Footer'
+import { getBlogPosts } from '@/lib/blogs'
 
 export default async function Home() {
-  const [projectEntries, researchEntries] = await Promise.all([
+  const [projectEntries, researchEntries, blogs] = await Promise.all([
     cms.getEntries('projects'),
     cms.getEntries('research-areas'),
+    getBlogPosts(),
   ])
   const projects = projectEntries
     .filter((entry) => entry.data.status === 'published')
@@ -40,6 +42,7 @@ export default async function Home() {
               featuredProjects={featuredProjects}
               researchAreas={researchAreas}
               otherProjects={otherProjects}
+              blogs={blogs}
             />
           </div>
         </div>
