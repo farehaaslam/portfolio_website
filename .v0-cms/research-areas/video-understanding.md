@@ -1,5 +1,5 @@
 ---
-title: Video Understanding
+title: Long Form Video Understanding
 subtitle: "Exploring video-language models, temporal reasoning, adaptive frame sampling, and retrieval-augmented generation for long-video understanding."
 order: 3
 status: published
