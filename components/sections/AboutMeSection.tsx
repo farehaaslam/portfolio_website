@@ -53,8 +53,12 @@ export function AboutMeSection() {
                       <div className="h-1 w-16 bg-white rounded-full mb-5" />
 
         <p className="text-base md:text-md text-muted-foreground leading-relaxed max-w-2xl">
-          I am a final-year Computer Engineering student at Jamia Millia Islamia focusing on applied AI, deep learning, and MLOps. I love building practical AI applications that solve real-world problems. I back my systems with automated, production-ready MLOps pipelines ensuring reliable data flow, efficient local or cloud execution, and seamless deployment.
-        </p>
+          Hello! I'm Fareha Aslam, a final-year Computer Engineering student at Jamia Millia Islamia.
+
+I'm genuinely fascinated by AI and the idea that we can teach machines to exhibit something resembling human intelligence through mathematics. I love diving deep into how things work under the hood, especially Transformers. It's fascinating to me how tweaking an architecture, changing an attention mechanism, or rethinking how information is represented can unlock entirely new possibilities.
+
+           The idea that a mechanism called attention could reshape how machines understand language, see images, interpret videos, and so much more still amazes me. Maybe, in the end, Attention Is All We Needed.
+           I'm here to explore, experiment, read research, build things, and understand just how far these ideas can go.                     </p>
       </div>
 
       {/* 4-Card Grid */}
