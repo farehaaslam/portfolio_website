@@ -69,28 +69,28 @@ export function AboutMeSection() {
       </div>
 
       {/* 4-Card Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-        {pillars.map((pillar) => (
-          <div
-            key={pillar.title}
-            className="group p-6 rounded-lg border border-border bg-background/50 hover:border-foreground/30 hover:bg-background/70 transition-all duration-300"
-          >
-            {/* Card Header */}
-            <h3 className="text-lg font-bold text-foreground mb-2">{pillar.title}</h3>
-            <p className="text-sm text-muted-foreground mb-4">{pillar.description}</p>
+      // <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+      //   {pillars.map((pillar) => (
+      //     <div
+      //       key={pillar.title}
+      //       className="group p-6 rounded-lg border border-border bg-background/50 hover:border-foreground/30 hover:bg-background/70 transition-all duration-300"
+      //     >
+      //       {/* Card Header */}
+      //       <h3 className="text-lg font-bold text-foreground mb-2">{pillar.title}</h3>
+      //       <p className="text-sm text-muted-foreground mb-4">{pillar.description}</p>
 
-            {/* Bullet Points */}
-            <ul className="space-y-2">
-              {pillar.approach.map((point) => (
-                <li key={point} className="flex gap-3 text-sm text-muted-foreground">
-                  <span className="text-foreground/60 flex-shrink-0 mt-0.5">•</span>
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
+      //       {/* Bullet Points */}
+      //       <ul className="space-y-2">
+      //         {pillar.approach.map((point) => (
+      //           <li key={point} className="flex gap-3 text-sm text-muted-foreground">
+      //             <span className="text-foreground/60 flex-shrink-0 mt-0.5">•</span>
+      //             <span>{point}</span>
+      //           </li>
+      //         ))}
+      //       </ul>
+      //     </div>
+      //   ))}
+      // </div>
     </section>
   )
 }
