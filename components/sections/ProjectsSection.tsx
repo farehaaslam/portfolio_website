@@ -120,7 +120,16 @@ export function ProjectsSection() {
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-2 mb-4">
+
+
+            <div className="space-y-2">
+              {project.description.map((desc, descIdx) => (
+                <p key={descIdx} className="text-sm text-muted-foreground leading-relaxed">
+                  • {desc}
+                </p>
+              ))}
+            </div>
+                        <div className="flex flex-wrap gap-2 mb-4">
               {project.tech.map((t) => (
                 <span
                   key={t}
@@ -128,14 +137,6 @@ export function ProjectsSection() {
                 >
                   {t}
                 </span>
-              ))}
-            </div>
-
-            <div className="space-y-2">
-              {project.description.map((desc, descIdx) => (
-                <p key={descIdx} className="text-sm text-muted-foreground leading-relaxed">
-                  • {desc}
-                </p>
               ))}
             </div>
           </div>
