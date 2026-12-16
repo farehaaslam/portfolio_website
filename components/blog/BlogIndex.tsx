@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import { formatDate } from 'v0-cms/react'
 import type { BlogEntry } from '@/lib/blogs'
@@ -27,7 +28,7 @@ export function BlogIndex({ posts }: BlogIndexProps) {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group grid gap-4 py-7 transition-colors md:grid-cols-[5rem_1fr_auto] md:items-start md:gap-8"
+              className="group grid gap-4 py-7 transition-colors md:grid-cols-[5rem_minmax(0,1fr)_12rem_auto] md:items-start md:gap-8"
             >
               <span className="font-mono text-xs text-muted-foreground">{String(index + 1).padStart(2, '0')}</span>
               <div>
@@ -52,6 +53,19 @@ export function BlogIndex({ posts }: BlogIndexProps) {
                   </ul>
                 )}
               </div>
+              {post.data.image && (
+                <div className="overflow-hidden rounded-md border border-border">
+                  <Image
+                    src={post.data.image}
+                    alt={`Cover image for ${post.title}`}
+                    width={720}
+                    height={405}
+                    unoptimized
+                    sizes="(min-width: 768px) 192px, 100vw"
+                    className="h-auto w-full object-cover transition-transform group-hover:scale-[1.02]"
+                  />
+                </div>
+              )}
               <ArrowRight aria-hidden="true" className="hidden size-5 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-foreground md:block" />
             </Link>
           ))}

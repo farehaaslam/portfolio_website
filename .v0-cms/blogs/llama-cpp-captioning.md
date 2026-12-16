@@ -1,6 +1,7 @@
 ---
 title: How switching to llama.cpp made captioning 2-4X faster
 description: How replacing Ollama with a direct llama.cpp backend improved multimodal captioning speed in gUrrT's video-understanding pipeline.
+image: https://miro.medium.com/v2/resize:fit:720/format:webp/1*jpYp2EXAUQpuExGtr3stbw.png
 date: '2026-06-16'
 status: published
 tags:

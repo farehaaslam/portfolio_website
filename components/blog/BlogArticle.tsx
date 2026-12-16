@@ -1,4 +1,5 @@
 import { ArrowLeft, ExternalLink } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import { Content, formatDate } from 'v0-cms/react'
 import type { BlogEntry } from '@/lib/blogs'
@@ -26,6 +27,18 @@ export function BlogArticle({ post }: BlogArticleProps) {
         <h1 className="text-balance text-3xl font-bold leading-tight tracking-tight text-foreground md:text-5xl">{post.title}</h1>
         {post.data.description && (
           <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">{post.data.description}</p>
+        )}
+        {post.data.image && (
+          <div className="mt-8 overflow-hidden rounded-lg border border-border">
+            <Image
+              src={post.data.image}
+              alt={`Cover image for ${post.title}`}
+              width={1200}
+              height={675}
+              unoptimized
+              className="h-auto w-full object-cover"
+            />
+          </div>
         )}
         {post.data.tags.length > 0 && (
           <ul className="mt-5 flex flex-wrap gap-2" aria-label="Topics">
