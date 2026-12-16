@@ -1,11 +1,18 @@
-'use client'
-
+import { cms } from '@/lib/cms'
+import type { PortfolioProject } from '@/lib/projects'
 import { Navigation } from '@/components/Navigation'
 import { Sidebar } from '@/components/Sidebar'
 import { MainContent } from '@/components/MainContent'
 import { Footer } from '@/components/Footer'
 
-export default function Home() {
+export default async function Home() {
+  const entries = await cms.getEntries('projects')
+  const projects = entries
+    .filter((entry) => entry.data.status === 'published')
+    .map((entry) => entry.data as PortfolioProject)
+  const featuredProjects = projects.filter((project) => project.featured)
+  const otherProjects = projects.filter((project) => !project.featured)
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navigation />
@@ -21,7 +28,7 @@ export default function Home() {
           
           {/* Right Content - col-span-8 */}
           <div className="lg:col-span-8">
-            <MainContent />
+            <MainContent featuredProjects={featuredProjects} otherProjects={otherProjects} />
           </div>
         </div>
       </div>
