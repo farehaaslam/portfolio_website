@@ -44,7 +44,7 @@ export function Sidebar() {
         {/* Tech Stack Pills */}
         <div>
           <div className="flex flex-wrap gap-2">
-            {[ 'Python', 'Docker', 'AWS', 'FastAPI', 'RAG','LLM'].map((tech) => (
+            {[ 'Python', 'Docker', 'Express', 'RAG','LLM','Inference Engineering','Multimodal AI','Video Understanding'].map((tech) => (
               <span
                 key={tech}
                 className="px-3 py-1.5 rounded-full text-xs font-medium bg-muted text-foreground border border-border hover:border-foreground/50 transition-colors cursor-default"

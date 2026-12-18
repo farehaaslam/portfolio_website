@@ -4,11 +4,20 @@ import { MapPin, ExternalLink } from 'lucide-react'
 
 export function ExperienceSection() {
   const experiences = [
+      {
+      role: 'Backend Engineering Intern ',
+      company: 'Hyrup.in',
+      //organization: 'Hyrup.in',
+      timeline: '2024',
+      location: 'New Delhi, India',
+      description:
+        'Responsible for designing and developing backend endpoints, database schemas,and worker onboarding APIs.',
+    },
     {
       role: 'Developer Team Member',
       company: 'Department of Computer Engineering',
       organization: 'Jamia Millia Islamia',
-      timeline: 'Aug 2023 - Present',
+      timeline: '2025',
       location: 'New Delhi, India',
       description:
         'Enhancing and maintaining the official department website, adding new features, and deploying content updates.',

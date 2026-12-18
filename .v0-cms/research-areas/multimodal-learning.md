@@ -1,0 +1,37 @@
+---
+title: Multimodal Learning
+subtitle: "Exploring how Transformer architectures extend beyond language to understand images, connect visual and textual representations, and enable multimodal intelligence."
+order: 2
+status: published
+entries:
+  - title: "An Image Is Worth 16×16 Words: Transformers for Image Recognition at Scale"
+    authors: "Alexey Dosovitskiy et al."
+    publication: "ICLR, 2021"
+    type: "Paper"
+    url: "https://arxiv.org/abs/2010.11929"
+    description: "Introduces Vision Transformer (ViT), representing images as sequences of patches processed by a standard Transformer encoder."
+  - title: "Learning Transferable Visual Models From Natural Language Supervision"
+    authors: "Alec Radford et al."
+    publication: "ICML, 2021"
+    type: "Paper"
+    url: "https://arxiv.org/abs/2103.00020"
+    description: "Introduces CLIP, learning aligned image and text representations through contrastive language-image pretraining on large-scale image-text pairs."
+  - title: "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation"
+    authors: "Junnan Li et al."
+    publication: "ICML, 2022"
+    type: "Paper"
+    url: "https://arxiv.org/abs/2201.12086"
+    description: "Presents a unified vision-language pretraining framework combining understanding and generation through caption bootstrapping and filtering."
+  - title: "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models"
+    authors: "Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi"
+    publication: "ICML, 2023"
+    type: "Paper"
+    url: "https://arxiv.org/abs/2301.12597"
+    description: "Introduces the Q-Former architecture to bridge frozen image encoders and frozen large language models for efficient vision-language learning."
+  - title: "Flamingo: A Visual Language Model for Few-Shot Learning"
+    authors: "Jean-Baptiste Alayrac et al."
+    publication: "NeurIPS, 2022"
+    type: "Paper"
+    url: "https://arxiv.org/abs/2204.14198"
+    description: "Introduces Flamingo, a multimodal architecture connecting pretrained vision encoders and language models through Perceiver Resampler and gated cross-attention layers, enabling few-shot learning from interleaved visual and textual inputs."
+---
