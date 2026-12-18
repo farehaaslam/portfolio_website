@@ -6,8 +6,8 @@ export function ExperienceSection() {
   const experiences = [
       {
       role: 'Backend Engineering Intern ',
-     // company: 'Department of Computer Engineering',
-      organization: 'Hyrup.in',
+      company: 'Hyrup.in',
+      //organization: 'Hyrup.in',
       timeline: '2024',
       location: 'New Delhi, India',
       description:
