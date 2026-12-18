@@ -24,9 +24,15 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="dark bg-background">
+    <html lang="en" className="dark bg-background" suppressHydrationWarning>
       <body className="font-sans antialiased bg-background text-foreground">
-        <ThemeProvider>
+        <ThemeProvider
+          attribute="data-theme"
+          defaultTheme="default"
+          enableSystem={false}
+          themes={["default", "daisyui"]}
+          disableTransitionOnChange
+        >
           {children}
           {process.env.NODE_ENV === 'production' && <Analytics />}
         </ThemeProvider>

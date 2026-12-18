@@ -2,12 +2,12 @@
 
 import { Download, Menu } from 'lucide-react'
 import { useState } from 'react'
+import { useTheme } from 'next-themes'
 import Image from 'next/image'
 import Link from 'next/link'
-import { useAppTheme } from '@/components/theme-provider'
 
 function ThemeSelector({ className }: { className: string }) {
-  const { theme, setTheme } = useAppTheme()
+  const { theme, setTheme } = useTheme()
 
   return (
     <label className={className}>
@@ -15,7 +15,7 @@ function ThemeSelector({ className }: { className: string }) {
       <select
         aria-label="Choose color theme"
         value={theme === 'daisyui' ? 'daisyui' : 'default'}
-        onChange={(event) => setTheme(event.currentTarget.value === 'daisyui' ? 'daisyui' : 'default')}
+        onChange={(event) => setTheme(event.currentTarget.value)}
         className="rounded-full border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus-visible:ring-2 focus-visible:ring-ring"
       >
         <option value="default">Default</option>
