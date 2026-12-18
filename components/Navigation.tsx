@@ -26,12 +26,6 @@ export function Navigation() {
           </Link>
 
           <div className="hidden items-center gap-8 md:flex">
-            <Link href="/#projects" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Projects
-            </Link>
-            <Link href="/#experience" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Experience
-            </Link>
             <Link href="/blog" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
               Blogs
             </Link>
@@ -62,12 +56,6 @@ export function Navigation() {
 
       {isOpen && (
         <div className="md:hidden border-t border-border bg-background/50 backdrop-blur-sm px-6 py-4 flex flex-col gap-4">
-          <Link href="/#projects" onClick={() => setIsOpen(false)} className="text-muted-foreground transition-colors hover:text-foreground">
-            Projects
-          </Link>
-          <Link href="/#experience" onClick={() => setIsOpen(false)} className="text-muted-foreground transition-colors hover:text-foreground">
-            Experience
-          </Link>
           <Link href="/blog" onClick={() => setIsOpen(false)} className="text-muted-foreground transition-colors hover:text-foreground">
             Blogs
           </Link>
