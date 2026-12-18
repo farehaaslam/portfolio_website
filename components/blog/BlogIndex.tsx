@@ -16,10 +16,9 @@ export function BlogIndex({ posts }: BlogIndexProps) {
       </Link>
       <header className="mb-12 mt-8 border-b border-border pb-8">
         <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">Writing &amp; notes</p>
-        <h1 className="text-balance text-4xl font-bold tracking-tight text-foreground md:text-6xl">Ideas in progress.</h1>
+        <h1 className="text-balance text-4xl font-bold tracking-tight text-foreground md:text-6xl"> Beyond the Code </h1>
         <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-          Technical deep dives on AI, machine learning, and building useful software.
-        </p>
+Deep dives into models, infrastructure, and software engineering       </p>
       </header>
 
       {posts.length > 0 ? (

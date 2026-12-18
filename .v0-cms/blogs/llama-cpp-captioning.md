@@ -90,6 +90,17 @@ Once the local server was live on port 8080, I swapped it into the pipeline to s
 
 ## Benchmarking: llama.cpp vs. Ollama
 
+| Duration | Total frames | Key frames | llama.cpp server | Ollama | Relative performance |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 min 45 sec | 3,165 | 7 | 10.4 sec | 24 sec | 2.307× faster |
+| 4 min 19 sec | 7,793 | 11 | 18.5 sec | 49 sec | 2.648× faster |
+| 13 min | 46,809 | 61 | 146 sec | 245 sec | 1.67× faster |
+| 23 min | 85,610 | 42 | 125.5 sec | 221 sec | 1.760× faster |
+| 53 min | 193,218 | 147 | 189 sec | 774 sec | 4.09× faster |
+| 60 min | 107,523 | 36 | 84.1 sec | 287 sec | 3.412× faster |
+
+*Performance comparison on NVIDIA RTX 4050 with 6 GB VRAM.*
+
 I swapped both backends into gUrrT's video pipeline. All benchmarks used the same model (Gemma 3 4B), quantization level, temperature settings, output token limits, and extracted keyframes. The only difference was the underlying infrastructure, GPU offloading, and parallelism. Tests were run on an NVIDIA RTX 4050 with 6 GB VRAM.
 
 Across all tested durations, llama.cpp achieved significantly lower inference times. The relative performance improvements ranged from 1.67× faster up to 4.09× faster, depending on workload complexity and video length. Even for smaller workloads it was 2.307–2.648× faster, indicating that overhead becomes noticeable immediately.
