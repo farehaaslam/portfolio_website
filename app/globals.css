@@ -74,6 +74,43 @@
   --sidebar-ring: #444444;
 }
 
+html[data-theme='daisyui'] {
+  color-scheme: dark;
+  --background: #1d232a;
+  --foreground: #f8fafc;
+  --card: #242c36;
+  --card-foreground: #f8fafc;
+  --popover: #2a323c;
+  --popover-foreground: #f8fafc;
+  --primary: #661ae6;
+  --primary-foreground: #ffffff;
+  --secondary: #d926aa;
+  --secondary-foreground: #ffffff;
+  --muted: #2a323c;
+  --muted-foreground: #a6adbb;
+  --accent: #1fb2a6;
+  --accent-foreground: #ffffff;
+  --destructive: #f87272;
+  --destructive-foreground: #1d232a;
+  --border: #374151;
+  --input: #2a323c;
+  --ring: #661ae6;
+  --chart-1: #661ae6;
+  --chart-2: #1fb2a6;
+  --chart-3: #d926aa;
+  --chart-4: #fbbd23;
+  --chart-5: #f87272;
+  --radius: 0.75rem;
+  --sidebar: #1d232a;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #661ae6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #2a323c;
+  --sidebar-accent-foreground: #f8fafc;
+  --sidebar-border: #374151;
+  --sidebar-ring: #661ae6;
+}
+
 @theme inline {
   --font-sans: 'Geist', 'Geist Fallback';
   --font-mono: 'Geist Mono', 'Geist Mono Fallback';

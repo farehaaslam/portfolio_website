@@ -2,8 +2,28 @@
 
 import { Download, Menu } from 'lucide-react'
 import { useState } from 'react'
+import { useTheme } from 'next-themes'
 import Image from 'next/image'
 import Link from 'next/link'
+
+function ThemeSelector({ className }: { className: string }) {
+  const { theme, setTheme } = useTheme()
+
+  return (
+    <label className={className}>
+      <span className="sr-only">Choose color theme</span>
+      <select
+        aria-label="Choose color theme"
+        value={theme === 'daisyui' ? 'daisyui' : 'default'}
+        onChange={(event) => setTheme(event.currentTarget.value)}
+        className="rounded-full border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      >
+        <option value="default">Default</option>
+        <option value="daisyui">DaisyUI</option>
+      </select>
+    </label>
+  )
+}
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false)
@@ -29,6 +49,7 @@ export function Navigation() {
             <Link href="/blog" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
               Blogs
             </Link>
+            <ThemeSelector className="ml-2" />
           </div>
         </div>
 
@@ -59,6 +80,7 @@ export function Navigation() {
           <Link href="/blog" onClick={() => setIsOpen(false)} className="text-muted-foreground transition-colors hover:text-foreground">
             Blogs
           </Link>
+          <ThemeSelector className="w-fit" />
             <a
               href="/resume.pdf"
               target="_blank"
